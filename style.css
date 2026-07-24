@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'inter', sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0;
+    min-height: 900px;
+}
+
+h1{
+    font-family: 'inter', sans-serif;
+    color: #333;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2{
+    font-family: 'inter', sans-serif;
+    text-align: center;
+    color: #666;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+h3{
+    display: block;
+    width: 100px;
+    text-align: left;
+    color: #444;
+    margin-top: 20px;
+    margin-right: auto;
+    margin-bottom: 20px;
+    margin: 10px;
+    font-size: 1.2rem;
+    
+}
+
+h4{
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: #444;
+    margin: 15px 0 5px 0;
+    font-size: 1.2rem;
+}
+
+input[type="date"]{
+    display: block;
+    margin-right: auto;
+    width: 150px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: 'inter', sans-serif;
+
+}
+input[type="time"]{
+    display: block;
+    margin: 10px auto;
+    text-align: center;
+    width: 65px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-family: 'inter', sans-serif;
+}
+
+h4{
+    color: #555;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+button{
+    display: block;
+    margin: 20px auto;
+    padding: 12px 24px;
+    border-radius: 100px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #4CAF50;
+    transform: scale(1.05);
+}
+
+seta-agenda{
+    display: flex;
+    align-items: center;
+
+}
+.container{
+    display: block;
+    display: none;
+    background-color: #e0e0e0;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 520px;
+    min-height: 600px;
+}
+
+.container.ativo{
+    display: block;
+}
+
+
+.container2{
+    width: 100%;
+    max-width: 500px;
+    margin-top: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    box-sizing: border-box;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.05);
+}
+
+
+
+.linha-serie{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.linha-serie textarea{
+    width: 100%;
+    min-width: 40px;
+    max-width: 150px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 10px 5px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    overflow: hidden;
+    line-height: 1.2rem;
+    resize: none;
+    display: block;
+    margin: 0 auto;
+    height: 35px;
+}
+
+.grupo-input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+    
+}
+
+.grupo-input textarea:focus{
+    border: 2px solid #4CAF50;
+    box-shadow: 0px 0px 8px rgba(76, 175, 80, 0.2);
+    outline: none;
+    padding: 5px 15px;
+    box-sizing: border-box;
+}
+
+.bloco-nota{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.bloco-nota textarea{
+    width: 80%;
+    max-width: 400px;
+    min-width: 40px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background-color: #fdfdfd;
+    resize: none;
+    outline: none;
+    transition: 0.3s; 
+}
+
+.bloco-nota textarea:focus{
+    border-color: #4CAF50;
+    box-shadow: 0px 0px 8px rgba(76, 175, 80, 0.2);
+}
+
+.botao-excluir{
+    display: block;
+    margin: 20px auto;
+    padding: 12px 24px;
+    border-radius: 100px;
+    background-color: #f7473b;
+     color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.botao-excluir:hover{
+    background-color: #f7473b;
+    transform: scale(1.05);
+}
+
+.botao-alinhamento{
+    display: flex;
+}
+
+.navegacao-agenda{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 50%;
+    margin-top: 20px;
+}
+
+.navegacao-agenda{
+    display: flex;
+}
+

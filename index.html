@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <title> document </title>
+</head>
+<body>
+    <div class="navegacao-agenda">
+        <button class="seta-agenda" id="btn-anterior"> &#10094; </button>
+
+        <div class="container ativo">
+            <h1> Focus! </h1>
+            <h2>Progressão de Carga🏆</h2>
+
+            <h3>Data:</h3>
+            <input type="date">
+
+            <h4> Início:</h4>
+            <input type="time">
+
+            <div class="botao-alinhamento">
+                <button class="btn-add-treino"> Adicionar treino⚡ </button>
+                <button class="botao-excluir btn-del-dia"> X </button> 
+            </div>
+
+            <div class="container2">
+                <div class="bloco-nota">
+                    <textarea rows="1" placeholder="Digite seu treino"></textarea>
+                </div>
+
+                <div class="botao-alinhamento">
+                    <button class="btn-add-serie"> Adicionar série⚡ </button>
+                    <button class="botao-excluir btn-del-treino"> X </button>
+                </div>
+
+                <div class="linha-serie">
+                    <div class="grupo-input">
+                        <h4> Repetições💪 </h4>
+                        <textarea rows="1"></textarea> 
+                    </div>
+
+                    <div class="grupo-input">
+                        <h4> Carga🏋️‍♂️</h4>
+                        <textarea rows="1"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <h4> Término: </h4>
+            <input type="time">
+
+        </div>
+
+        <button class="seta-agenda" id="btn-proximo"> &#10095; </button>
+    </div>
+</body>
+<script src="scripts.js"></script>
+</html>
